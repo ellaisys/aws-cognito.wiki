@@ -1,7 +1,7 @@
 * Existing Release
-> Improved error handling
-> Configurable username parameter
-> Allow user activation
+1. Improved error handling
+2. Configurable username parameter
+3. Allow user activation
 
 * Future Enhancements
-> Allow multipool user creation
+1. Allow multipool user creation
