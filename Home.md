@@ -1,57 +1,75 @@
+# Welcome to AWS Cognito for Laravel
 
-# AWS Cognito for Laravel
+Welcome to the official Wiki of **[[ellaisys/aws-cognito](https://github.com/ellaisys/aws-cognito)](https://github.com/ellaisys/aws-cognito)**.
 
-Welcome to the official documentation of
-**ellaisys/aws-cognito**.
+This Wiki is a technical knowledge base dedicated to **Amazon Cognito, AWS Identity and Access Management (IAM), authentication, authorization, and Laravel integration**.
 
-A Laravel authentication package that integrates
-Amazon Cognito with Laravel's native authentication
-ecosystem.
+Whether you are integrating Amazon Cognito into a Laravel application, exploring modern authentication mechanisms, or learning about AWS identity and security services, this Wiki aims to provide practical guidance, technical explanations, and implementation insights.
 
-It supports web and API authentication, MFA, SRP,
-FIDO2 Passkeys, remembered devices and more.
+## About the Project
 
-## Documentation
+**AWS Cognito for Laravel** is a Laravel package that integrates Amazon Cognito with Laravel's authentication ecosystem.
 
-### Getting Started
+It provides developers with tools to implement secure authentication for web applications and APIs while leveraging Amazon Cognito's identity management capabilities.
 
-- [Introduction](Introduction)
-- [Installation](Installation)
-- [Quick Start](Quick-Start)
-- [AWS Cognito Configuration](AWS-Cognito-Configuration)
+The package covers several authentication capabilities, including:
 
-### Authentication
+- User registration, verification, and authentication.
+- Session-based and API authentication.
+- Secure token management and validation.
+- Secure Remote Password (SRP) authentication.
+- Multi-Factor Authentication (MFA).
+- FIDO2 and Passkey authentication.
+- Device authentication and management.
+- Laravel authentication integration.
 
-- [User Registration](User-Registration)
-- [User Authentication](User-Authentication)
-- [API Authentication](API-Authentication)
-- [Session Authentication](Session-Authentication)
+Explore the [[GitHub repository](https://github.com/ellaisys/aws-cognito)](https://github.com/ellaisys/aws-cognito) for installation instructions, source code, releases, and project updates.
 
-### Advanced Features
+## Technical Knowledge Base
 
-- [SRP Authentication](SRP-Authentication)
-- [Multi-Factor Authentication](MFA)
-- [Device Authentication](Device-Authentication)
-- [Passkeys / FIDO2](Passkeys)
+Beyond package-specific documentation, this Wiki also explores broader topics in cloud identity and application security.
 
-### Developer Reference
+### AWS Identity and Access Management (IAM)
 
-- [Laravel Configuration](Laravel-Configuration)
-- [Artisan Commands](Artisan-Commands)
-- [Architecture](Architecture)
-- [API Reference](API-Reference)
-- [Troubleshooting](Troubleshooting)
+Understand how AWS manages identities, permissions, and access to resources.
 
-## Resources
+Topics include IAM users, groups, roles, policies, permission boundaries, cross-account access, and security best practices.
 
-- [GitHub Repository](https://github.com/ellaisys/aws-cognito)
-- [Demo Application](https://github.com/ellaisys)
-- [Packagist](https://packagist.org/packages/ellaisys/aws-cognito)
-- [Report an Issue](https://github.com/ellaisys/aws-cognito/issues)
+### Amazon Cognito
+
+Explore Amazon Cognito and its role in application identity management.
+
+Topics include User Pools, Identity Pools, authentication flows, JWT tokens, OAuth 2.0, OpenID Connect, MFA, SRP, and passwordless authentication.
+
+### Authentication and Authorization
+
+Learn about the technologies and standards behind modern identity management.
+
+Topics include OAuth 2.0, OpenID Connect, JSON Web Tokens (JWT), SAML, FIDO2, WebAuthn, Passkeys, and multi-factor authentication.
+
+### Laravel and Cloud Integration
+
+Discover practical approaches to integrating cloud identity services into Laravel applications.
+
+Topics include authentication guards, middleware, API security, token lifecycle management, custom authentication flows, and AWS SDK integration.
+
+## Documentation and Resources
+
+- **[[GitHub Repository](https://github.com/ellaisys/aws-cognito)](https://github.com/ellaisys/aws-cognito)** – Source code, releases, and contributions.
+- **[[Packagist](https://packagist.org/packages/ellaisys/aws-cognito)](https://packagist.org/packages/ellaisys/aws-cognito)** – Package installation and release information.
+- **[[Issues](https://github.com/ellaisys/aws-cognito/issues)](https://github.com/ellaisys/aws-cognito/issues)** – Bug reports and feature requests.
+- **[[GitHub Pages](https://ellaisys.github.io/aws-cognito/)](https://ellaisys.github.io/aws-cognito/)** – Official project documentation website.
 
 ## Contributing
 
-Contributions, suggestions, and documentation
-improvements are welcome.
+Knowledge sharing and community contributions are welcome.
 
-Please refer to the repository's CONTRIBUTING.md.
+If you find an issue, have a suggestion, or would like to contribute a technical article, feel free to participate through the project's GitHub repository.
+
+## Our Goal
+
+The goal of this Wiki is to build a practical and evolving knowledge base around **cloud identity, authentication, authorization, and application security**.
+
+By bringing together AWS technologies, modern authentication standards, and Laravel development practices, we hope to make complex identity concepts easier to understand and implement.
+
+**Explore, learn, build, and share.**
